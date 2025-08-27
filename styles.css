@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("https://images.pexels.com/photos/2078266/pexels-photo-2078266.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  height: 99%;
+}
+.homebtn {
+  text-decoration: none;
+  background-color: rgba(255, 0, 0, 0);
+  color: white;
+  margin-top: 5px;
+  margin-left: 60%;
+  border: none;
+}
+h1 {
+  margin-top: 150px;
+  margin-bottom: 0;
+  letter-spacing: 5px;
+  font-size: 72px;
+}
+h2 {
+  margin-top: 5px;
+  margin-bottom: 30px;
+  letter-spacing: 5px;
+  font-size: 72px;
+}
+h4 {
+  margin-bottom: 0;
+  letter-spacing: 3px;
+}
+.loading {
+  width: 500px;
+  height: 15px;
+  margin: auto;
+  background: white;
+  box-shadow: rgba(0, 0, 0, 0.589) 0px 4px 10px;
+}
+.loadingbar {
+  width: 75%;
+  height: 100%;
+  background: lightblue;
+}
+.loadinglabel {
+  display: flex;
+  justify-content: space-between;
+  width: 500px;
+  margin: 5px auto;
+  font-size: 16px;
+}
+.notifyme {
+  margin: 45px 0;
+  width: 140px;
+  height: 35px;
+  background: lightblue;
+  border: none;
+  font-size: 16px;
+}
+.notiapp {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.fa-brands,
+.fa-solid {
+  padding: 4px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+hr {
+  opacity: 0.3;
+  width: 70%;
+}
+.foot {
+  margin-top: auto;
+  color: lightgrey;
+  opacity: 0.6;
+}
